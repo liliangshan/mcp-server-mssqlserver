@@ -1,0 +1,45 @@
+# 开发文件
+test-*.js
+*.test.js
+*.spec.js
+coverage/
+.nyc_output/
+
+# 日志文件
+logs/
+*.log
+
+# 开发配置
+.vscode/
+.cursor/
+.eslintrc*
+.prettierrc*
+.editorconfig
+
+# 临时文件
+*.tmp
+*.temp
+.DS_Store
+Thumbs.db
+
+# 源代码映射
+*.map
+
+# 环境文件
+.env
+.env.local
+.env.*.local
+
+# 文档（可选，如果包太大）
+README.zh-CN.md
+SCHEMA_USAGE.md
+
+# Git相关
+.git/
+.gitignore
+
+# 其他
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*

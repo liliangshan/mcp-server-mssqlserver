@@ -1,0 +1,38 @@
+{
+  "name": "@liangshanli/mcp-server-mssqlserver",
+  "version": "2.0.1",
+  "description": "MCP MSSQL Server with DDL support, permission control and operation logs",
+  "main": "bin/cli.js",
+  "bin": {
+    "mcp-server-mssqlserver": "bin/cli.js"
+  },
+  "scripts": {
+    "start": "node bin/cli.js",
+    "dev": "node --inspect bin/cli.js",
+    "test": "node test-simple.js",
+    "test-full": "node test-mcp.js",
+    "start-managed": "node start-server.js",
+    "daemon": "node start-server.js",
+    "server": "node src/server-final.js"
+  },
+  "keywords": [
+    "mcp",
+    "mssql",
+    "sqlserver",
+    "server",
+    "ddl",
+    "database"
+  ],
+  "author": "liliangshan",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/liliangshan/mcp-server-mssqlserver"
+  },
+  "dependencies": {
+    "mssql": "^10.0.2"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0"
+  }
+}
